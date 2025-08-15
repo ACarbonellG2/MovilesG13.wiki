@@ -48,6 +48,11 @@ Purpose: Identify if the interviewee already applies structured expense tracking
 * Would you find it useful to have a tool that helps you manage your finances in a more interactive way, and maybe even offers a reward?
 Purpose: Explore openness to an engaging and potentially gamified financial management tool, while identifying interest in reward-based motivation.
 
+
+## 3. Interview Summary 
+
+Sebastian Ramirez
+
 [Audio Interview 1 finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/entrevista1_sebastian_ramirez.mp3)
 
 **Transcription:**
@@ -70,8 +75,6 @@ Have you tried any tool to manage your finances?
 Once, I downloaded an application to keep track of my monthly budget, but there are always unexpected expenses, and then I get lazy about recording them. So, I wasn’t really diligent with that.
 Okay, thank you, Andrés.
 
-## 3. Interview Summary 
-The following link leads you to the audio interview summary .... Link 
 
 ## 4. Situations for interviews 
 Sebsatian Ramirez
