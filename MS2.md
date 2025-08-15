@@ -37,6 +37,15 @@ Purpose: Identify desired features and priorities for a potential solution.
 * Is there anything else about your finances or tools you wish existed that we haven’t talked about?
 Purpose: Provide space for additional insights or needs that may not have been covered by previous questions.
 
-
+Sebastian Ramirez
+Interview structure
+* Would you say you manage your finances?
+Purpose: Assess the interviewee’s self-perception and habits regarding financial management.
+* Do you currently use any tool to manage your finances?
+Purpose: Understand whether they already rely on a method or technology for financial organization.
+* Do you categorize your expenses, for example, into university expenses and personal expenses?
+Purpose: Identify if the interviewee already applies structured expense tracking and segmentation.
+* Would you find it useful to have a tool that helps you manage your finances in a more interactive way, and maybe even offers a reward?
+Purpose: Explore openness to an engaging and potentially gamified financial management tool, while identifying interest in reward-based motivation.
 
 
