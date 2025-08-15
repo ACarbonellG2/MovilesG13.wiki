@@ -67,7 +67,7 @@ Okay, thank you, Andrés.
 
 ## 3. Interview Summary 
 
-**Aca va el audio de resumen que muestra lo relevante de todas la entrevistas, Entrevistas van en el punto de arriba. **
+**Aca va el audio de resumen que muestra lo relevante de todas la entrevistas, Entrevistas van en el punto de arriba.**
 
 ## 4. Situations for interviews 
 Sebsatian Ramirez
