@@ -9,7 +9,7 @@
 ## 2. Interview structures and transcripts 
 
 **Amalia**
-
+Interview structure 
 * Can you tell me what you do?
 Purpose: Build rapport and understand the interviewee’s occupation, which may influence income stability and financial habits.
 * Are you working or studying?
@@ -34,6 +34,39 @@ Purpose: Measure openness to adopting a new digital solution.
 Purpose: Identify desired features and priorities for a potential solution.
 * Is there anything else about your finances or tools you wish existed that we haven’t talked about?
 Purpose: Provide space for additional insights or needs that may not have been covered by previous questions.
+
+[Interview with Valeria--> Finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/Entrevista_finance_Amalia.mp3)
+
+_Interview Transcript _
+- Hi Valeria, thank you for taking the time to talk with me. I'm working on a project and I'm interviewing students or recent-ish graduates to understand their challenges, especially in personal finance management. Can you tell me what you do? Are you working? Are you studying? 
+
+I'm currently working. I work at a law firm. 
+
+- Can you tell me about your daily routine? 
+
+Yes, so I wake up very early in the morning. I like to go to the gym first and then I walk to my office. I usually buy a coffee on the way and then I go to work. I stay there all day and then I return home at night. 
+
+- Okay. Would you say you manage your finances?
+
+ I guess it would depend. Maybe it depends on the month because usually there are always months where I have more expenses or other situations that make me spend more but it's definitely a goal. 
+
+- Do you have trouble at all keeping up with your finances or just like the months you spend more? 
+
+No, definitely in general I used to try using the notes app in my phone to keep track of my expenses but at the end it's just a very long list of numbers that never really tell me anything or help me understand where my money is going and what are my actual expenses.
+
+- Okay, how important do you think it is for you to have a clearer view of your finances? 
+
+I think it's really important for me, especially because of my age. When I started thinking of the future and going and living alone and many other things, I started realizing how important it is to have a very good consciousness of my expenses and to be more financially responsible. 
+
+- Would you like to use an app or would you use an app to track your finances? 
+
+I would definitely use an app that could help me do what I was trying to do on my notes app. Maybe an app that can help me,  give me like statistics or graphs or charts or even divide my expenses by different categories to help me keep track of them.
+
+- Okay, so my question was what would you like to see in a finance tracking app? But I guess you answered that one. So is there anything else about your finances or tools you wish existed but haven't been talked about? 
+
+No, I think a good app to help me track everything would just be Perfect. 
+
+- Perfect, Valeria. Thank you so much for your time.
 
 **Sebastian Ramirez**
 
