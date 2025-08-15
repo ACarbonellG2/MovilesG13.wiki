@@ -3,7 +3,7 @@ Grupo 13 Moviles
 
 - Sebatian Ramirez 202123415
 - Ali Cifci 202210698
-- Nicolas Coca 
+- Harold Nicolás Coca 202111176 
 - Amalia Carbonell 202122079 
 
 Entregables Semanales 
