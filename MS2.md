@@ -55,7 +55,9 @@ Purpose: Explore openness to an engaging and potentially gamified financial mana
 Sebastian Ramirez
 
 [Interview 1 finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/entrevista1_sebastian_ramirez.mp3)
+
 Transcription: 
+
 Hello, we’re here with Alejandra. So, Alejandra, do you manage your finances?
 Well… not very well, just so-so.
 Do you have any tool to manage your finances?
