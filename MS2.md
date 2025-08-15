@@ -86,6 +86,50 @@ The journey map for the finance tracking problem is shown in the following image
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap.png)
 
 
+## 6. Brainstorming process 
+
+The brainstorming process started before class, where we explored multiple possible problems and generated four initial ideas:
+- Food Waste Reduction App.
+- Where to eat at university
+- Personal Finance Tracking App.
+- Wellness Habit Tracker.
+As a group, we evaluated these ideas based on relevance, potential impact, and personal interest, narrowing them down to two topics we felt most motivated to develop:
+- A Personal Finance Tracking App to improve expense/income organization and financial visibility.
+- A “Where to Eat” University App to help decide where to eat quickly based on preferences, price, and location.
+
+After selecting our two concepts, we brainstormed possible features for each and discussed what each would require in terms of functionality and technical capabilities. We also discussed other posible solutions people might have right now. 
+Personal Finance: 
+
+* Potential Features & Decisions
+* Savings goal – Include; track progress toward a target amount.
+* Expense categories – Include; manual categorization.
+* Monthly comparison – Include; compare spending to previous months.
+* Spending metrics & graphs – Include; visual summaries of spending patterns.
+* Photo receipts – Include; notes section to add quick pictures of receipt to later log expenses.
+* Intelligent alerts – Include; notify when near category limits.
+* Automatic Apple Pay expense tracking
+* Microbusiness income separation – Include; separate personal and small business finances.
+* Expense source tracking – Include; identify where each income/expense came from.
+* Bank balance integration – Include; sync balances from different institutions.
+* Excel tracking sheet 
+* Notes app tracking 
+
+Feature Capabilities 
+Camera – Yes; to take photos of receipts for quick expense logging.
+Bluetooth – No
+GPS – No
+NFC – No
+Notifications – Yes; to send reminders for logging expenses or paying bills.
+Wi-Fi – Maybe
+Offline capability – Yes; to allow expense logging without internet and sync later.
+Voice command – Maybe; could be used to log expenses hands-free.
+Accelerometer – No
+Other app integration – No currently; potential for future integration with Apple Pay or reading SMS for transaction detection.
+Touch gestures – Yes; to make navigation and category movement more intuitive.
+External hardware – No
+Microphone – Maybe; could be used for voice note expenses.
+Flashlight – No
+
 
 
 
