@@ -37,8 +37,6 @@ Purpose: Provide space for additional insights or needs that may not have been c
 
 **Sebastian Ramirez**
 
-Interview structure
-
 * Would you say you manage your finances?
 Purpose: Assess the interviewee’s self-perception and habits regarding financial management.
 * Do you currently use any tool to manage your finances?
@@ -51,7 +49,7 @@ Purpose: Explore openness to an engaging and potentially gamified financial mana
 
 ## 3. Interview Summary 
 
-Sebastian Ramirez
+**Sebastian Ramirez**
 
 [Audio Interview 1 finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/entrevista1_sebastian_ramirez.mp3)
 
