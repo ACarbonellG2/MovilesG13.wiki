@@ -68,6 +68,59 @@ No, I think a good app to help me track everything would just be Perfect.
 
 - Perfect, Valeria. Thank you so much for your time.
 
+**Nicolás Coca**
+Interview Structure
+
+* When it’s lunchtime at university, what do you usually do?
+Purpose: Understand the interviewee’s typical lunchtime behavior and flow of activities.
+* Do you decide in advance where to eat, or in the moment?
+Purpose: Identify whether their choice is planned or spontaneous.
+
+* What types of places or food do you usually consider?
+Purpose: Learn about their regular preferences and range of options.
+
+* How often do you try a new place? Can you remember the last time?
+Purpose: Assess openness to novelty and factors influencing change in eating habits.
+
+* How do you usually decide where to eat?
+Purpose: Explore the main methods used to gather information and make choices.
+
+* Do you search online, ask friends, check social media, use apps, or just walk around?
+Purpose: Determine the most common information sources and decision triggers.
+
+* How much do time and distance influence your choice?
+Purpose: Understand logistical constraints affecting decision-making.
+
+* How do you feel when choosing — relaxed, rushed, indecisive, frustrated?
+Purpose: Identify emotional factors in the decision process.
+
+* How do you usually pay — cash, card, or mobile app?
+Purpose: Gather insights on payment habits and technological adoption.
+
+* Why do you prefer certain places over others?
+Purpose: Identify key drivers behind preferences (taste, price, service, etc.).
+
+* What makes you return to a place or avoid it?
+Purpose: Reveal loyalty factors and deterrents in dining choices.
+
+* Why don’t you try new places more often?
+Purpose: Discover barriers to trying new options (trust, habit, convenience).
+
+* If you had to choose one main factor — price, flavor, speed, variety, atmosphere, recommendations — which would it be?
+Purpose: Prioritize the most important decision-making criteria.
+
+* Who is usually involved in deciding where to eat?
+Purpose: Determine if the decision is individual or group-based.
+
+* Who do you eat with most often?
+Purpose: Understand social dining patterns and relationships.
+
+* Who would you ask for recommendations?
+Purpose: Identify trusted sources of influence.
+
+* Who has the most influence over your final decision — friends, online reviews, social media?
+Purpose: Identify the strongest external influences in dining decisions.
+
 **Sebastian Ramirez**
 
 * Would you say you manage your finances?
