@@ -55,12 +55,11 @@ Purpose: Explore openness to an engaging and potentially gamified financial mana
 Sebastian Ramirez
 
 [Interview 1 finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/entrevista1_sebastian_ramirez.mp3)
-* Transcription: Hello, we’re here with Alejandra. So, Alejandra, do you manage your finances?
+Transcription: 
+Hello, we’re here with Alejandra. So, Alejandra, do you manage your finances?
 Well… not very well, just so-so.
-
 Do you have any tool to manage your finances?
 Sometimes, when I decide to handle them and really take a look, I use Excel, but honestly, I don’t use it much.
-
 Okay, and do you have certain categories for your expenses? For example, university expenses —since you study design— and your personal ones.
 Yes, yes, yes. Well, university, transportation, food, and then whatever is left over after that.
 
