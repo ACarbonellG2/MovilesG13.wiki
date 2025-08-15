@@ -6,11 +6,9 @@
 4. Food waste is a major problem and one of the main sources of waste. Businesses in the food industry often produce more than they need to meet customer demand. To address this issue, there are two solutions that can be implemented. One is to change the business model to one where food is only prepared once an order is placed. The other solution is to sell or give away excess food. An app can be used to connect nearby consumers with businesses that have leftover food. This allows customers to "rescue" the food and prevents it from going to waste. The app can also help users find nearby shops, such as restaurants, cafes, and bakeries. While there may not be discounts on the food, the service is still developing and the concept of rescuing food is still meaningful.
 
 
-## 2. Interviews
+## 2. Interview structures and transcripts 
 
-Amalia
-
-Interview structure 
+**Amalia**
 
 * Can you tell me what you do?
 Purpose: Build rapport and understand the interviewee’s occupation, which may influence income stability and financial habits.
@@ -37,7 +35,7 @@ Purpose: Identify desired features and priorities for a potential solution.
 * Is there anything else about your finances or tools you wish existed that we haven’t talked about?
 Purpose: Provide space for additional insights or needs that may not have been covered by previous questions.
 
-Sebastian Ramirez
+**Sebastian Ramirez**
 
 Interview structure
 
@@ -50,10 +48,6 @@ Purpose: Identify if the interviewee already applies structured expense tracking
 * Would you find it useful to have a tool that helps you manage your finances in a more interactive way, and maybe even offers a reward?
 Purpose: Explore openness to an engaging and potentially gamified financial management tool, while identifying interest in reward-based motivation.
 
-## 3. Interview summary and transcription
-
-Sebastian Ramirez
-
 [Audio Interview 1 finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/entrevista1_sebastian_ramirez.mp3)
 
 **Transcription:**
@@ -63,5 +57,19 @@ Do you have any tool to manage your finances?
 Sometimes, when I decide to handle them and really take a look, I use Excel, but honestly, I don’t use it much.
 Okay, and do you have certain categories for your expenses? For example, university expenses —since you study design— and your personal ones.
 Yes, yes, yes. Well, university, transportation, food, and then whatever is left over after that.
+
+## 3. Interview Summary 
+The following link leads you to the audio interview summary .... Link 
+
+## 4. Situations for interviews 
+
+
+## 5. Journey Maps 
+We created two journey maps, one for each of the problems we were interested in solving and exploring. 
+The journey map for the finance tracking problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap.png)
+![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap.png)
+
+
+
 
 
