@@ -38,7 +38,9 @@ Purpose: Identify desired features and priorities for a potential solution.
 Purpose: Provide space for additional insights or needs that may not have been covered by previous questions.
 
 Sebastian Ramirez
+
 Interview structure
+
 * Would you say you manage your finances?
 Purpose: Assess the interviewee’s self-perception and habits regarding financial management.
 * Do you currently use any tool to manage your finances?
@@ -47,5 +49,19 @@ Purpose: Understand whether they already rely on a method or technology for fina
 Purpose: Identify if the interviewee already applies structured expense tracking and segmentation.
 * Would you find it useful to have a tool that helps you manage your finances in a more interactive way, and maybe even offers a reward?
 Purpose: Explore openness to an engaging and potentially gamified financial management tool, while identifying interest in reward-based motivation.
+
+## 3. Interview summary and transcription
+
+Sebastian Ramirez
+
+[Interview 1 finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/entrevista1_sebastian_ramirez.mp3)
+* Transcription: Hello, we’re here with Alejandra. So, Alejandra, do you manage your finances?
+Well… not very well, just so-so.
+
+Do you have any tool to manage your finances?
+Sometimes, when I decide to handle them and really take a look, I use Excel, but honestly, I don’t use it much.
+
+Okay, and do you have certain categories for your expenses? For example, university expenses —since you study design— and your personal ones.
+Yes, yes, yes. Well, university, transportation, food, and then whatever is left over after that.
 
 
