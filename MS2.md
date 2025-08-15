@@ -58,6 +58,15 @@ Sometimes, when I decide to handle them and really take a look, I use Excel, but
 Okay, and do you have certain categories for your expenses? For example, university expenses —since you study design— and your personal ones.
 Yes, yes, yes. Well, university, transportation, food, and then whatever is left over after that.
 
+[Audio Interview 2 finance app](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/entrevista2_sebastian_ramirez.mp3)
+
+**Transcription:**
+Well, here we are with Andrés. So, Andrés, do you manage your finances?
+More or less… I could be more responsible, to be honest.
+Have you tried any tool to manage your finances?
+Once, I downloaded an application to keep track of my monthly budget, but there are always unexpected expenses, and then I get lazy about recording them. So, I wasn’t really diligent with that.
+Okay, thank you, Andrés.
+
 ## 3. Interview Summary 
 The following link leads you to the audio interview summary .... Link 
 
