@@ -1,0 +1,41 @@
+## 1.Problems we considered
+
+1. Paradis Estudio is a creative hub that drives Bogotá’s entertainment industry by combining products, communication, and experiences to optimize processes, save resources, and boost artist visibility. It offers strategic spaces and campaigns to connect with targeted audiences, generate media impact, and commercialize diverse artistic expressions for both local and international talent.
+Its approach is a competitive “cocktail” of strategies ensuring effective promotion and minimum sales per activation. Paradis also envisions a mobile app as a digital hub for artists, featuring portfolios, music, videos, event schedules, networking tools, ticket and merchandise sales, and data analytics for audience insights.
+2. Lack of personal financial control is a common issue that affects people’s ability to make informed decisions. Daily expenses often go unrecorded and income is not organized, leading to a false perception of available money. To address this, an app could allow users to quickly log each expense or income, automatically categorize transactions, and display visual reports. The app could also send alerts when spending in a certain category exceeds the planned limit and generate personalized recommendations to optimize the budget. This would give users a clear, real-time view of their finances and help prevent unnecessary debt.
+3. Maintaining healthy habits, such as getting enough sleep, exercising, or eating well, is essential for overall well-being, yet many people lack a system to measure their progress. Without a clear record, it is difficult to identify patterns or areas for improvement. An app could solve this by allowing users to easily log these habits, generate statistics and correlations (for example, how sleep affects mood), and offer personalized suggestions based on the data. It could also send reminders and propose small challenges to build consistency. This would help users make conscious decisions to improve their quality of life.
+4. Food waste is a major problem and one of the main sources of waste. Businesses in the food industry often produce more than they need to meet customer demand. To address this issue, there are two solutions that can be implemented. One is to change the business model to one where food is only prepared once an order is placed. The other solution is to sell or give away excess food. An app can be used to connect nearby consumers with businesses that have leftover food. This allows customers to "rescue" the food and prevents it from going to waste. The app can also help users find nearby shops, such as restaurants, cafes, and bakeries. While there may not be discounts on the food, the service is still developing and the concept of rescuing food is still meaningful.
+
+
+## 2. Interviews
+
+Amalia
+
+Interview structure 
+
+* Can you tell me what you do?
+Purpose: Build rapport and understand the interviewee’s occupation, which may influence income stability and financial habits.
+* Are you working or studying?
+Purpose: Clarify the interviewee’s primary activity to contextualize their financial needs and constraints.
+* Can you tell me a bit about your daily routine?
+Purpose: Identify patterns in daily life that could impact financial management habits.
+* Would you say you manage your finances?
+Purpose: Assess self-perception regarding financial management skills and practices.
+* Do you have trouble keeping up with your finances?
+Purpose: Identify whether there is a perceived problem and how significant it is.
+* Why is that? Because you don't want to? Does it take too much time? Or you don't have a system?
+Purpose: Explore the root causes of difficulties in managing finances, whether motivational, logistical, or due to lack of tools.
+* How do you keep track of your income and expenses right now?
+Purpose: Understand current financial tracking methods and tools.
+* Have you ever used any tools like spreadsheets, budgeting apps, or anything like that?
+Purpose: Learn about previous exposure to financial management tools and gauge familiarity with technology.
+* How important do you think it is for you to have a clearer view of your finances?
+Purpose: Assess motivation and willingness to improve financial visibility.
+* Would you use an app to track your finances?
+Purpose: Measure openness to adopting a new digital solution.
+* What would you like to see in a finance tracking app?
+Purpose: Identify desired features and priorities for a potential solution.
+* Is there anything else about your finances or tools you wish existed that we haven’t talked about?
+Purpose: Provide space for additional insights or needs that may not have been covered by previous questions.
+
+
