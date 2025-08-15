@@ -1,4 +1,4 @@
-## 1.Problems we considered
+## 1. Problems we considered
 
 1. In university areas, food options are often abundant but scattered, making it difficult for students and staff to quickly decide where to eat. When people are unsure about what they want or lack information about nearby choices, they tend to waste time, repeat the same places, or end up with unsatisfying meals. This indecision can lead to frustration, missed opportunities to discover new spots, and inefficient use of limited lunch breaks.
 2. Lack of personal financial control is a common issue that affects people’s ability to make informed decisions. Daily expenses often go unrecorded and income is not organized, leading to a false perception of available money. To address this, an app could allow users to quickly log each expense or income, automatically categorize transactions, and display visual reports. The app could also send alerts when spending in a certain category exceeds the planned limit and generate personalized recommendations to optimize the budget. This would give users a clear, real-time view of their finances and help prevent unnecessary debt.
@@ -134,6 +134,44 @@ Feature Capabilities:
 * Microphone – Maybe; could be used for voice note expenses.
 * Flashlight – No
 
+We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_finance.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
+![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_finance.png)
+
+We did the same process for the "Where to eat" at university problem. 
+
+Potential Features & Decisions
+
+* Preference selection – Include; allows users to set dietary restrictions, cuisine preferences, or favorite food types.
+* Food type filters – Include; quick filtering by categories such as fast food, healthy, vegetarian, vegan and desserts.
+* Discounts – Include; display available student discounts or special offers.
+* Live location – Include; show walking time from current position to restaurant.
+* Reviews and comments – Include; allow users to see and leave feedback on restaurants.
+* Price filter – Include; filter options based on budget range.
+* Alerts – Include; notify about promotions, new restaurants, or time-sensitive offers.
+* RestauAndes, people currently use it to look for good restaurants 
+* Google maps, see restaurants near me 
+* Walking around and finding something you like
+* Repeating restaurants 
+
+Feature Capabilities:
+
+* Camera – No
+* Bluetooth – No
+* GPS – Yes; to determine proximity to restaurants and provide directions.
+* NFC – No
+* Notifications – Yes; to send alerts about discounts or offers.
+* Wi-Fi – Yes; required for fetching restaurant data and offers.
+* Offline capability – No; live updates are required for accurate information.
+* Voice command – No
+* Accelerometer – No
+* Other app integration – No
+* Touch gestures – Yes; for quick navigation and selecting filters.
+* External hardware – No
+* Microphone – No
+* Flashlight – No
+
+We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_food.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
+![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_food.png)
 
 
 
