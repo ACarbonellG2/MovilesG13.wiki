@@ -174,4 +174,8 @@ We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbone
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_food.png)
 
 
+After defining the initial features for the Personal Finance Tracking App, we conducted user interviews to validate whether these functions addressed real needs. The interviews revealed common pain points: many people either didn’t track their finances at all or relied on inefficient tools such as Excel or the notes app on their phone. They reported difficulty keeping a consistent log of expenses, a lack of visibility over their spending patterns, and frustration with time-consuming manual processes.
+We translated these findings into a Customer Journey Map that illustrated the typical experience of someone trying to manage their finances. The journey began with the realization of needing better control, followed by attempts to log expenses with existing tools, and ended with the desire for a more accessible, real-time solution. Key emotions ranged from initial frustration and confusion to relief when visualizing financial data clearly.
+This process confirmed that our proposed app features — such as quick expense logging , intelligent alerts for overspending, visual reports, and automatic categorization — directly targeted the core problems identified in the interviews. 
+
 
