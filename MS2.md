@@ -292,9 +292,8 @@ Okay, thank you, Andrés.
 
 ## 3. Interview Summary 
 
-The relevant audio segments from the interviews for both topics are compiled in the following audio file: [link].
+The relevant audio segments from the interviews for both topics are compiled in the following audio file: [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/Interviews/RelevantInterviewSegments.mp3).
 
-**Aca va el audio de resumen que muestra lo relevante de todas la entrevistas, Entrevistas van en el punto de arriba.**
 
 ## 4. Situations for interviews 
 Amalia Carbonell 
