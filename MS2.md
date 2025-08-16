@@ -435,4 +435,4 @@ We translated these findings into a Customer Journey Map that illustrated the ty
 This process confirmed that our proposed app features — such as quick expense logging , intelligent alerts for overspending, visual reports, and automatic categorization — directly targeted the core problems identified in the interviews. 
 
 ## 7. Video of the Solution Prototype
-[link]
+The video of the solution prototype we built based on the brainstorming process is available in the following video file: [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/PrototypeVideo.mp4)
