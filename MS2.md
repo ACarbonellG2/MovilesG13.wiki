@@ -434,4 +434,5 @@ After defining the initial features for the Personal Finance Tracking App, we co
 We translated these findings into a Customer Journey Map that illustrated the typical experience of someone trying to manage their finances. The journey began with the realization of needing better control, followed by attempts to log expenses with existing tools, and ended with the desire for a more accessible, real-time solution. Key emotions ranged from initial frustration and confusion to relief when visualizing financial data clearly.
 This process confirmed that our proposed app features — such as quick expense logging , intelligent alerts for overspending, visual reports, and automatic categorization — directly targeted the core problems identified in the interviews. 
 
-
+## 7. Video of the Solution Prototype
+[link]
