@@ -224,6 +224,8 @@ Okay, thank you, Andrés.
 
 ## 3. Interview Summary 
 
+The relevant audio segments from the interviews for both topics are compiled in the following audio file: [link].
+
 **Aca va el audio de resumen que muestra lo relevante de todas la entrevistas, Entrevistas van en el punto de arriba.**
 
 ## 4. Situations for interviews 
@@ -271,8 +273,6 @@ The journey map for the finance tracking problem is shown in the following image
 The journey map for the where to eat at university problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap2.jpeg)
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap2.jpeg)
 
-
-Problem 1
 
 
 ## 6. Brainstorming process 
