@@ -121,7 +121,7 @@ Purpose: Identify trusted sources of influence.
 * Who has the most influence over your final decision — friends, online reviews, social media?
 Purpose: Identify the strongest external influences in dining decisions.
 
-_Interview Transcript_
+_Interview #1 Transcript_
 
 - Speaker 1: 
 Good afternoon, my name is Nicolás Coca, and for the Mobile Application Development course, I’m going to interview Nicolás Ruiz about his lunch habits at the university. So, if you’d like, you can introduce yourself and we’ll get started.
@@ -191,6 +191,74 @@ Thank you for this great opportunity, Nicolás.
 
 - Speaker 1:
 Alright.
+
+_Interview #2 Transcript_
+
+- Speaker 1:
+Good afternoon, my name is Nicolás Coca, and for the Mobile Application Development course, I’m going to interview Carlos to ask him about his routine and lunch habits at the university. So, hi Carlos—let’s start by talking a bit about what your lunchtime is usually like at the university. I’d like to know what you usually do, how you decide where to eat, and what influences that choice. So, please introduce yourself and tell me what you do when lunchtime arrives at the university—walk me through it step by step.
+
+- Speaker 2:
+Well, Nicolás, first I try to see if I can meet up with a friend, since I personally don’t have a strong preference, but they know more about the restaurants in the area. I rely on them before going to a restaurant near the university.
+
+- Speaker 1:
+So, you decide where to go on the spot depending on that, right?
+
+- Speaker 2:
+Yes, mainly based on the decision they make, since I don’t have much information myself when it comes to choosing a restaurant. I simply rely on the information they have.
+
+- Speaker 1:
+You mentioned that—how often do you try a new place? When was the last time you did it, or do you almost always go to the same spots?
+
+- Speaker 2:
+Usually two or three times per semester I’ll try a new place that’s opened. But generally no, I prefer to go back to the ones I already know.
+
+- Speaker 1:
+And aside from your friends’ recommendations, how much do time and distance influence where you go to eat?
+
+- Speaker 2:
+Honestly, they influence a lot. I prefer to spend little time and keep the distance short—I don’t want to go too far from the university.
+
+- Speaker 1:
+And when you’re making this decision, is it usually relaxed, rushed, indecisive, or maybe frustrating if there’s nothing you like?
+
+- Speaker 2:
+Somewhere between indecisive and rushed, because sometimes I arrive at a restaurant and it’s not what I expected, so I end up feeling disappointed when it comes time to order something.
+
+- Speaker 1:
+And when you’ve decided, how do you usually pay—cash, card, or bank transfer?
+
+- Speaker 2:
+I usually prefer card, and if that’s not possible, then a bank transfer, since I don’t usually carry much cash with me.
+
+- Speaker 1:
+And aside from what you’ve already mentioned about your friends, what makes you prefer certain places over others—price, flavor, speed? Which factors influence you the most if you had to choose?
+
+- Speaker 2:
+Speed and price—I’d say those are the two main factors I take into account when deciding to return to a restaurant.
+
+- Speaker 1:
+And what factors make you go back to a place, or avoid one you’ve been to before?
+
+- Speaker 2:
+If the service was bad or if I had a bad experience with the food—those are mainly the factors that make me not want to return to a restaurant.
+
+- Speaker 1:
+So, as you’ve said, your decision is mostly influenced by your friends, since you’re not as familiar with all the options available. If you needed recommendations, you’d ask them, right?
+
+- Speaker 2:
+Or sometimes I’ll ask professors I’m close with, since they also know a lot about restaurants around campus.
+
+- Speaker 1:
+I think that’s everything. Thank you very much for sharing your experience. Is there anything else about your lunch decision-making that you think is important to mention that we haven’t discussed?
+
+- Speaker 2:
+It would be interesting to have an app where you could see information about what types of restaurants are nearby, their prices, and the type of food they serve. That would be useful at the university.
+
+- Speaker 1:
+Perfect. Thank you for your time and your answers. Have a great day.
+
+- Speaker 2:
+Likewise.
 
 **Sebastian Ramirez**
 
