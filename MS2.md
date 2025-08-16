@@ -259,6 +259,8 @@ We created two journey maps, one for each of the problems we were interested in 
 The journey map for the finance tracking problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap.png)
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap.png)
 
+Problem 1
+
 
 ## 6. Brainstorming process 
 
