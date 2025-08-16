@@ -121,6 +121,76 @@ Purpose: Identify trusted sources of influence.
 * Who has the most influence over your final decision — friends, online reviews, social media?
 Purpose: Identify the strongest external influences in dining decisions.
 
+_Interview Transcript_
+
+Speaker 1
+Good afternoon, my name is Nicolás Coca, and for the Mobile Application Development course, I’m going to interview Nicolás Ruiz about his lunch habits at the university. So, if you’d like, you can introduce yourself and we’ll get started.
+Speaker 2
+Sure. My name is Nicolás Ruiz. I’m in my ninth semester of Systems Engineering, and I’m very excited to be part of this interview. Thank you very much for the opportunity, Nicolás.
+
+Speaker 1
+Alright. To start, let’s talk a bit about what your lunchtime at the university is usually like—get to know a bit more about what you do and how you decide where to eat, and what influences that choice. So, I’d like to ask you first: when it’s time for lunch, what do you usually do? Walk me through it step by step—do you decide ahead of time or in the moment? What types of places or food do you usually consider? And how often do you do that?
+
+Speaker 2
+Well, I usually don’t think much in advance about where I’m going to eat. I prefer to see, in the moment, what options I have. Normally, I really like going to “corrientazo”-type restaurants (daily set lunch menus); I really enjoy that kind of food. What were the other questions?
+
+Speaker 1
+What types of places or food you consider—though you’ve already said that. And do you like to try new places that open near the university? When was the last time you tried a new place?
+
+Speaker 2
+Yes, I really enjoy trying new places. I try to visit at least one new place a week. However, it’s becoming more difficult because I have to ask a friend or hear from other people about the places they like. There’s really no straightforward way to know what new places there are or what they serve. So, I do like trying new things, but it’s getting harder.
+
+Speaker 1
+You mentioned you like “corrientazo” places among the variety of restaurants near campus. How do you decide which one to go to? Do you get information beforehand—ask friends, check social media, use an app—or do you just go and see what’s available? How much do time and distance influence your choice? And how do you feel during the decision-making process—relaxed or careful about choosing? How does it work for you?
+
+Speaker 2
+My main criterion is taste. But if I go to the same restaurant many times, I get tired of the flavor and want to switch. So yes, it’s mostly about which one I’ve enjoyed most recently, but I also like to rotate. Usually, I ask a friend or someone I know if they’ve been there and what they thought. That’s my main way of finding out about restaurants. Sometimes it’s a bit frustrating to pass by a place, not knowing how the food is, and not knowing anyone who has tried it. I don’t like going somewhere without at least some idea that the food will be good.
+
+Speaker 1
+Got it. And how do you usually pay—cash, card, or some kind of transfer app? Which do you use most?
+
+Speaker 2
+It depends, but usually by transfer through an app like Nequi, or in cash.
+
+Speaker 1
+And apart from taste, why would you prefer some places over others?
+
+Speaker 2
+Another important factor for me is price. If two restaurants serve a similar style of food but one is significantly cheaper, I’ll choose the cheaper one.
+
+Speaker 1
+Do you also care about things like the atmosphere or customer service? Do you rate restaurants that have that option? Or is it not so important as long as taste and price are right?
+
+Speaker 2
+As for ratings, I’m not really interested in sharing reviews on platforms like Google. I do notice the atmosphere, and those are things I’d mention if someone personally asked me for my opinion about a place.
+
+Speaker 1
+What makes you return to a place, or stop going altogether?
+
+Speaker 2
+If I go somewhere and the atmosphere is fine and the food is good, I have no problem going back. For me not to return, it would have to be that the food was really bad or that the service staff treated me poorly or said something I didn’t like. I think those are the reasons I wouldn’t go back.
+
+Speaker 1
+Lastly, who usually participates in the decision of where to eat? Do you normally go alone or with friends? If you need recommendations, who do you ask? Are there other people—like on social media or from university—who influence your final decision?
+
+Speaker 2
+I usually eat with friends, and when choosing a place, each person suggests somewhere they like. If someone says it’s a place they really enjoyed, with great food, it’s more likely we’ll go there. That’s how we form an opinion about a restaurant we haven’t been to yet—through conversations with friends. But apart from that word-of-mouth, I don’t really know of another reliable way to know if a place will be good.
+
+Speaker 1
+Perfect. Thanks for sharing your experience. Is there anything else about your lunchtime experience that you think is important to mention, that we haven’t discussed? Or have we covered everything?
+
+Speaker 2
+I’d like to emphasize that there’s a lack of a reliable way—other than word-of-mouth—for someone to know if a restaurant is good or not.
+
+Speaker 1
+Yes, I understand. Perfect. Thank you very much for your time and for answering the questions.
+
+Speaker 2
+Thank you for this great opportunity, Nicolás.
+
+Speaker 1
+Alright.
+
 **Sebastian Ramirez**
 
 * Would you say you manage your finances?
