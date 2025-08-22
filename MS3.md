@@ -68,7 +68,7 @@ Through the iterative process of divergence and convergence, our team concluded 
 
 # 3. Empathy Maps 
 
-Perspectives: 
+Prospectives: 
 
 1. This user is someone who wants to start saving money but struggles to understand where their money is going. They try to write down expenses and set money aside, but find it hard to stay motivated and often feel discouraged when progress toward their goal seems too slow. 
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/EmpathyMap1.png)
