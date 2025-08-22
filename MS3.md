@@ -73,8 +73,7 @@ Perspectives:
 1. This user is someone who wants to start saving money but struggles to understand where their money is going. They try to write down expenses and set money aside, but find it hard to stay motivated and often feel discouraged when progress toward their goal seems too slow. 
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/EmpathyMap1.png)
 
-2. Harold Nicolás Coca
-This user has an irregular income, often working part-time jobs, freelance projects, or gig economy work. Because their earnings fluctuate from month to month, they find it difficult to plan ahead and prioritize expenses. They feel stress and anxiety when income is low, relief when it is high, and struggle to maintain stable savings. Their main goal is to gain visibility and control over their variable cash flow, ensuring essentials are covered before discretionary spending.
+2. This user has an irregular income, often working part-time jobs, freelance projects, or gig economy work. Because their earnings fluctuate from month to month, they find it difficult to plan ahead and prioritize expenses. They feel stress and anxiety when income is low, relief when it is high, and struggle to maintain stable savings. Their main goal is to gain visibility and control over their variable cash flow, ensuring essentials are covered before discretionary spending.
 
 
 <img width="2000" height="1250" alt="empa" src="https://github.com/user-attachments/assets/fb6e9f40-b8cc-4c74-b1d2-26639eeef68a" />
