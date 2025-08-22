@@ -1,5 +1,5 @@
-## 2. The Decision Process
-# Decision Process Using Divergence and Convergence
+
+# 2. Decision Process Using Divergence and Convergence
 
 ## 1. Divergence Phase – Generating and Exploring Ideas
 At the beginning, our team opened the space for creativity without limitations. The goal was to explore as many potential solutions as possible to address problems that students or young professionals might face in their daily lives. During this brainstorming stage, we came up with several ideas:
