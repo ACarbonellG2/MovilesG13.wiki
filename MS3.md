@@ -66,7 +66,7 @@ After analyzing each option, the team moved into the final convergence phase. Us
 ## 5. Outcome
 Through the iterative process of divergence and convergence, our team concluded that the **Personal Finance Tracking App** best aligned with user needs, feasibility, and long-term impact. This structured decision-making process ensured we considered a wide range of ideas before focusing our efforts on the most promising solution.
 
-# Empathy Maps 
+# 3. Empathy Maps 
 
 Perspectives: 
 
@@ -77,3 +77,7 @@ Perspectives:
 
 
 <img width="2000" height="1250" alt="empa" src="https://github.com/user-attachments/assets/fb6e9f40-b8cc-4c74-b1d2-26639eeef68a" />
+
+# 4. Personas
+
+# 5. Solution for the selected problem
