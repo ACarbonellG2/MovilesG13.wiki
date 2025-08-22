@@ -108,3 +108,60 @@ Prospectives:
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/Persona.png)
 
 # 5. Solution for the selected problem
+
+Solution Description: Personal Finance Tracking App
+The proposed solution is a mobile application designed to help users, particularly students and young professionals, manage their personal finances. The app focuses on providing a clear visual representation of spending habits, enabling users to track income, categorize expenses, and monitor their financial goals.
+
+The app's design, as shown in the video, is clean and intuitive, with a black and white interface that emphasizes data visualization. It aims to solve the user pain points identified in the interviews, such as the lack of a system for tracking expenses, difficulty in understanding spending patterns, and the feeling of being overwhelmed by financial responsibilities.
+
+Screen-by-Screen Breakdown
+1. Sign Up Screen
+This is the initial screen for new users. It features fields for a username and password and a "SIGN UP" button. This screen is the entry point to the application, creating a unique user account to store and track their financial data securely.
+
+2. General Balance Screen
+This screen serves as the main dashboard, providing an at-a-glance overview of the user's finances.
+
+Balance Graph: A prominent circular graph displays the user's progress toward a goal, labeled as "Saving of the week," with a percentage and a value (e.g., "82"). This visual element is a key motivator, showing immediate progress.
+
+Wavy Line Graph: A line graph below the circular one visualizes a trend over time, likely representing spending or balance fluctuations.
+
+Action Buttons: Two clear call-to-action buttons allow the user to "Add Income" and "Add Expense," which are the most frequent actions users will take.
+
+"VIEW BALANCE" Button: A central button provides a deeper dive into the detailed balance.
+
+3. Balance Screen
+This screen provides a more detailed view of the user's financial status, building on the General Balance screen.
+
+Monthly View: The screen allows users to select a specific month ("MAY," "JUNE," "NOW") to view their financial data for that period.
+
+User Profile: A profile icon and name ("HELLO MGLOVIN") personalize the experience.
+
+Spending Graph: A bar chart displays spending habits, likely broken down by categories or time periods, helping users see where their money is going. This addresses the interviewees' need for visual reports and graphs.
+
+Savings Goals: The screen shows progress toward a "Saving goal" with a progress bar and allows users to "Add Saving goal" and view multiple goals ("Saving goal 1," "Saving goal 2").
+
+Report Generation: A "Generate report" button allows users to create a comprehensive report of their financial activity, addressing the need for better financial visibility.
+
+4. Income Entry Screen
+This is the screen for users to log a new source of income.
+
+Wavy Line Graph: The top of the screen features a visual element consistent with the General Balance screen.
+
+Input Fields: Users can manually enter the "Name" of the income source, the "Number" (amount), and select the "Currency."
+
+"Add income" Button: This button registers the new income.
+
+Saved Incomes: A dropdown menu labeled "Saved incomes" allows users to quickly select and add recurring income sources, simplifying the process.
+
+5. Expense Entry Screen
+This screen is where users log their daily expenses.
+
+Expense Graph: A bar chart at the top shows a breakdown of expenses, likely by category. This reinforces the app's focus on providing visual insights.
+
+Input Fields: Similar to the income screen, users can manually enter the expense "Name," "Number" (amount), and select a "Category" (not explicitly shown but implied by the chart).
+
+"Add expense" Button: This registers the new expense.
+
+"Saved Expenses" Button: A button labeled "Save Expense" is present, indicating the ability to store and reuse common expenses for faster logging, a key feature to address the difficulty of maintaining consistent logs.
+
+"VIEW EXPENSE" Button: Another call-to-action to view details on their expenses.
