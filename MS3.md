@@ -109,7 +109,7 @@ Prospectives:
 
 # 5. Solution for the selected problem
 
-Solution Description: Personal Finance Tracking App
+Personal Finance Tracking App
 The proposed solution is a mobile application designed to help users, particularly students and young professionals, manage their personal finances. The app focuses on providing a clear visual representation of spending habits, enabling users to track income, categorize expenses, and monitor their financial goals.
 
 The app's design, as shown in the video, is clean and intuitive, with a black and white interface that emphasizes data visualization. It aims to solve the user pain points identified in the interviews, such as the lack of a system for tracking expenses, difficulty in understanding spending patterns, and the feeling of being overwhelmed by financial responsibilities.
