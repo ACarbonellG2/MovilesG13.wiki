@@ -104,4 +104,8 @@ Prospectives:
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/EmpathyMap4.png)
 # 4. Personas
 
+1. 
+The persona is Valeria, a 24 year old lawyer starting her career, looking to save money, gain financial independence, and build a stable future while navigating the challenges of budgeting and expense tracking.
+![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/Persona.png)
+
 # 5. Solution for the selected problem
