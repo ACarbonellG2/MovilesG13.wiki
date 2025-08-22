@@ -1,4 +1,4 @@
-
+# 1. Brainstorming Process
 # 2. Decision Process Using Divergence and Convergence
 
 ## 1. Divergence Phase – Generating and Exploring Ideas
