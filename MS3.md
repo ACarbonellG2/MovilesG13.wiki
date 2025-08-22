@@ -76,4 +76,3 @@ Perspectives:
 2. Harold Nicolás Coca
 
 
-<img width="2000" height="1250" alt="Empathy ma_2025-08-22_13-34-55" src="https://github.com/user-attachments/assets/8e955e20-baeb-435e-8862-48c04e588806" />
