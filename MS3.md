@@ -1,4 +1,22 @@
 # 1. Brainstorming Process
+
+The brainstorming process began before class, where we explored multiple possible problems and generated four initial ideas:
+1. Food Waste Reduction App
+2. “Where to Eat” at University App
+3. Personal Finance Tracking App
+4. Wellness Habit Tracker
+
+As a group, we evaluated these ideas based on relevance, potential impact, and personal interest, narrowing them down to two topics we felt most motivated to develop:
+- A Personal Finance Tracking App to improve expense/income organization and financial visibility.
+- A “Where to Eat” University App to help decide where to eat quickly based on preferences, price, and location.
+
+During class, we used an improvisation activity based on the “Yes, and…” technique. Each team member had to build on another’s idea instead of rejecting or limiting it. This exercise pushed us to explore both the finance and food directions more creatively. For example, we imagined exaggerated scenarios — like an app that could automatically know what you ate or one that prevented overspending by warning you before a purchase. The exercise helped us expand the range of possible features and stretch our imagination.
+Ultimately, while the food app had interesting possibilities, we were more drawn to the finance idea because it felt different from typical student projects and addressed a problem many of us personally experienced.
+
+From there, we brainstormed detailed features for each concept and analyzed their feasibility using an Effort vs. Impact graph, which helped us prioritize high-value functionalities. We then validated the personal finance concept through user interviews, which confirmed that many people either didn’t track their finances at all or relied on inefficient tools such as Excel or notes apps. This validation strengthened our decision to move forward with the finance app.
+
+After the brainstorming and the “Yes, and…” activity, we moved into a new stage of discussion based on the user interviews and the first prototype. The interviews confirmed the main pain points: people found it hard to stay consistent with logging expenses, lacked visibility over where their money was going, and felt unmotivated when progress toward savings goals was unclear. Using these insights, we designed an early prototype focused on quick expense logging, goal tracking, and visual summaries.The prototype helped us visualize our solution and everything that can be made from this. 
+
 # 2. Decision Process Using Divergence and Convergence
 
 ## 1. Divergence Phase – Generating and Exploring Ideas
