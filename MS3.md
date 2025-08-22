@@ -2,7 +2,7 @@
 # 2. Decision Process Using Divergence and Convergence
 
 ## 1. Divergence Phase – Generating and Exploring Ideas
-<img width="3000" height="1500" alt="double_diamond_decision_adjusted" src="https://github.com/user-attachments/assets/fa124b2c-b78e-4407-8454-852eae1722ba" />
+<img width="3000" height="1000" alt="double_diamond_decision_adjusted" src="https://github.com/user-attachments/assets/fa124b2c-b78e-4407-8454-852eae1722ba" />
 
 At the beginning, our team opened the space for creativity without limitations. The goal was to explore as many potential solutions as possible to address problems that students or young professionals might face in their daily lives. During this brainstorming stage, we came up with several ideas:
 
