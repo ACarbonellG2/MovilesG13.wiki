@@ -100,6 +100,7 @@ Prospectives:
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/EmpathyMap2.png)
 )
 
+4. This user is a young professional living with roommates or a partner, managing shared expenses like rent, utilities, and subscriptions. While they value transparency and fairness in splitting costs, they often feel awkward reminding others to pay their share and stressed when reimbursements are delayed. They want a simple way to track group expenses, avoid conflicts, and ensure everyone contributes fairly without friction.
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/EmpathyMap4.png)
 # 4. Personas
 
