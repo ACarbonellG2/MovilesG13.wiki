@@ -99,6 +99,8 @@ Prospectives:
 3. This user is a newly graduated individual starting their first job. While they are excited about achieving financial independence and proud when they manage to save, they also feel overwhelmed by responsibilities, rising living costs, and the lack of clarity about where their money goes. They think about the need to take finances seriously and build a solid financial base but struggle with occasional overspending and limited budgeting tools.
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/EmpathyMap2.png)
 )
+
+![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/EmpathyMap4.png)
 # 4. Personas
 
 # 5. Solution for the selected problem
