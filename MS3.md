@@ -2,6 +2,7 @@
 # 2. Decision Process Using Divergence and Convergence
 
 ## 1. Divergence Phase – Generating and Exploring Ideas
+![alt](url)
 At the beginning, our team opened the space for creativity without limitations. The goal was to explore as many potential solutions as possible to address problems that students or young professionals might face in their daily lives. During this brainstorming stage, we came up with several ideas:
 
 - **Personal Finance App**: an application where users can register income and expenses, track their spending habits, and receive reports for better financial awareness.  
