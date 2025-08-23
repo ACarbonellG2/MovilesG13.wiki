@@ -102,10 +102,18 @@ Prospectives:
 
 4. This user is a young professional living with roommates or a partner, managing shared expenses like rent, utilities, and subscriptions. While they value transparency and fairness in splitting costs, they often feel awkward reminding others to pay their share and stressed when reimbursements are delayed. They want a simple way to track group expenses, avoid conflicts, and ensure everyone contributes fairly without friction.
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/EmpathyMap4.png)
+
+5. The persona is Andrés, a 22-year-old student who is about to graduate. He is looking to manage his finances better, since he often struggles to stay disciplined when recording his expenses. To solve this, he considers two solutions: downloading a mobile finance app and creating an Excel template. However, both options present challenges—finance apps do not meet his expectations in terms of usability, and Excel requires too much time and effort to update consistently. Andrés wants to have full control of his money, avoid unconscious spending habits, and save for special activities, but his lack of discipline and the limitations of current tools make this difficult.
+
+
 # 4. Personas
 
 1.  The persona is Valeria, a 24 year old lawyer starting her career, looking to save money, gain financial independence, and build a stable future while navigating the challenges of budgeting and expense tracking.
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/Persona.png)
+
+2. The persona is Andrés, a student who is about to graduate. He is looking to manage his finances better. In this case, he considers two solutions: downloading a mobile app and creating an Excel template.
+![alt]
+(https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/persona_andres.png)
 
 # 5. Solution for the selected problem
 
