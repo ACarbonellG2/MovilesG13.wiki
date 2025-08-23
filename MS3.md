@@ -104,7 +104,8 @@ Prospectives:
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/EmpathyMap4.png)
 
 5. The persona is Andrés, a 22-year-old student who is about to graduate. He is looking to manage his finances better, since he often struggles to stay disciplined when recording his expenses. To solve this, he considers two solutions: downloading a mobile finance app and creating an Excel template. However, both options present challenges—finance apps do not meet his expectations in terms of usability, and Excel requires too much time and effort to update consistently. Andrés wants to have full control of his money, avoid unconscious spending habits, and save for special activities, but his lack of discipline and the limitations of current tools make this difficult.
-
+![alt]
+(https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/andres_empathy_map.png)
 
 # 4. Personas
 
