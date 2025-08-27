@@ -1,4 +1,11 @@
 # 1. Description of the problems and the proposed solution 
+
+### Problem Description
+Many users face difficulties in managing their personal finances because they do not have clear visibility of their daily expenses and progress toward financial goals. This lack of awareness often leads to overspending, missed saving opportunities, and financial stress. When they have a saving goal they usually give up when they can't see the progress or when they overspend. 
+
+### Proposed Solution
+We propose a mobile app that helps users track their expenses and monitor their savings goals in a simple and interactive way. By collecting and analyzing personal financial data, the app provides tailored insights, reminders, and recommendations that directly improve the user’s daily financial decisions. It gives the user a chance to log their expenses separated by categories defined by them, set multiple saving goals and see their progress, and log their income. 
+
 # 2. Personas
 # 3. PAS
 # 4. Context Canvas
