@@ -14,47 +14,6 @@ We propose a mobile app that helps users track their expenses and monitor their 
 # 5. Business questions
 
 ### **Type 1 – App’s Telemetry**
-(related to crashes, bugs, performance, device-related statistics)
-
-- What is the distribution of iOS devices where our app is installed?
-
-- How often do users abandon the app after the onboarding process, and what are the common friction points? (also Type 2 & 3)
-
-### **Type 2 – Direct User Experience Improvement**
-(focus on improving daily usage/interaction)
-
-- What is the approximate date when the user registers their income?
-
-- What are the titles or categories that users use to register their expenses?
-
-- What is the user’s preferred payment method?
-
-- How much time does it take for the user to reach their saving goal?
-
-- Is the user tracking their expenses daily, and if not, what is the time range they use? (also Type 3)
-
-- What are the main issues that prevent users from tracking their expenses?
-
-- How often do users abandon the app after the onboarding process, and what are the common friction points? (also Type 1 & 3)
-
-### **Type 3 – Features Analysis**
-(decisions on implementing, removing, or redesigning features)
-
-- Is the user tracking their expenses daily, and if not, what is the time range they use? (also Type 2)
-
-- How often do users abandon the app after the onboarding process, and what are the common friction points? (also Type 1 & 2)
-
-- Which features are rarely used but require high maintenance costs, and should they be removed or redesigned?
-
-### **Type 4 – Benefits from Data**
-(how the business can profit or leverage data with third parties)
-
-- What mechanisms could make the app profitable?
-
-
-# Version 2 preguntas 
-
-### **Type 1 – App’s Telemetry**
 
 * What is the distribution of iOS and Android devices where the app is installed?
 * What is the average app loading time, and is it within our performance goal?
