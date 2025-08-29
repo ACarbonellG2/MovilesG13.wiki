@@ -334,9 +334,7 @@ Ali Cifci
 
 ## 5. Journey Maps 
 We created two journey maps, one for each of the problems we were interested in solving and exploring. 
-The journey map for the finance tracking problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap.png)
-
-
+The journey map for the finance tracking problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap.png)
 ![](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap.png)
 
 The journey map for the where to eat at university problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap2.jpeg)
@@ -392,7 +390,7 @@ Feature Capabilities:
 * Microphone – Maybe; could be used for voice note expenses.
 * Flashlight – No
 
-We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_finance.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
+We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/effortVSimpact_finance.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
 ![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/effortVSimpact_finance.png)
 
 We did the same process for the "Where to eat" at university problem. 
