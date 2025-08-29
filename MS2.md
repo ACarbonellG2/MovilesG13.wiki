@@ -335,10 +335,12 @@ Ali Cifci
 ## 5. Journey Maps 
 We created two journey maps, one for each of the problems we were interested in solving and exploring. 
 The journey map for the finance tracking problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap.png)
-![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap.png)
 
-The journey map for the where to eat at university problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap2.jpeg)
-![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/JourneyMap2.jpeg)
+
+![](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap.png)
+
+The journey map for the where to eat at university problem is shown in the following image and can also be found in the following [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap2.jpeg)
+![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/JourneyMap2.jpeg)
 
 
 
@@ -391,7 +393,7 @@ Feature Capabilities:
 * Flashlight – No
 
 We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_finance.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
-![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_finance.png)
+![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/effortVSimpact_finance.png)
 
 We did the same process for the "Where to eat" at university problem. 
 
@@ -426,8 +428,8 @@ Feature Capabilities:
 * Microphone – No
 * Flashlight – No
 
-We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_food.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
-![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/effortVSimpact_food.png)
+We plotted each idea on an [Effort vs. Impact graph](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/effortVSimpact_food.png), allowing us to identify quick wins and high-value features that justify higher implementation effort.
+![alt](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/effortVSimpact_food.png)
 
 
 After defining the initial features for the Personal Finance Tracking App, we conducted user interviews to validate whether these functions addressed real needs. The interviews revealed common pain points: many people either didn’t track their finances at all or relied on inefficient tools such as Excel or the notes app on their phone. They reported difficulty keeping a consistent log of expenses, a lack of visibility over their spending patterns, and frustration with time-consuming manual processes.
@@ -435,4 +437,4 @@ We translated these findings into a Customer Journey Map that illustrated the ty
 This process confirmed that our proposed app features — such as quick expense logging , intelligent alerts for overspending, visual reports, and automatic categorization — directly targeted the core problems identified in the interviews. 
 
 ## 7. Video of the Solution Prototype
-The video of the solution prototype we built based on the brainstorming process is available in the following video file: [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/PrototypeVideo.mp4)
+The video of the solution prototype we built based on the brainstorming process is available in the following video file: [link](https://github.com/ACarbonellG2/MovilesG13/blob/main/Pictures/PrototypeVideo.mp4)
